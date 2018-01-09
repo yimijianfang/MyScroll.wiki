@@ -1,5 +1,9 @@
+调试界面
+
 1.引入MyScroll.js
+
 2.html加入
+
 new MyScroll({
 		"color":"rgb(10, 116, 218)",//进度条颜色
 		"debounce":50,//节流时间ms
