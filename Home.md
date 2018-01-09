@@ -1,6 +1,6 @@
 1.引入MyScroll.js
 2.html加入
-`new MyScroll({
+new MyScroll({
 		"color":"rgb(10, 116, 218)",//进度条颜色
 		"debounce":50,//节流时间ms
 		"height":"3px",//进度条高度
@@ -23,4 +23,4 @@
 				}
 			}
 		]
-	});`
+	});
